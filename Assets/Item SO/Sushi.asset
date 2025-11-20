@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fff579bbea5dc2346a4bb9a040c082f7, type: 3}
+  m_Name: Sushi
+  m_EditorClassIdentifier: 
+  itemName: Sushi
+  icon: {fileID: 7021786519927762060, guid: 5c46c245766c4e844b558caa6e46c950, type: 3}
+  description: A Japnese food
+  maxStack: 99
+  statToChange: 1
+  amountToChangeState: 9

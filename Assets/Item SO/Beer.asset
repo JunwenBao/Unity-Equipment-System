@@ -10,8 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fff579bbea5dc2346a4bb9a040c082f7, type: 3}
-  m_Name: Apple
+  m_Name: Beer
   m_EditorClassIdentifier: 
-  itemName: 
-  statToChange: 0
-  amountToChangeState: 0
+  itemName: Beer
+  icon: {fileID: -8837891727262127866, guid: 5c46c245766c4e844b558caa6e46c950, type: 3}
+  description: Let's drink!
+  maxStack: 99
+  statToChange: 2
+  amountToChangeState: 10
